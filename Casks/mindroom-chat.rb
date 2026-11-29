@@ -1,6 +1,6 @@
 cask "mindroom-chat" do
-  version "2026.11.481"
-  sha256 "032dbaa1ec72d7f1689f22d471c5d28d230dcec72e69f8bb13e996aad744fb8f"
+  version "2026.11.482"
+  sha256 "01924e654fb6b298dca0d6d2bc5d4aaebeac07db24c7db49ab4e37d3cba4f7bd"
 
   url "https://github.com/mindroom-ai/mindroom-chat/releases/download/v#{version}/MindRoom-Chat.dmg"
   name "MindRoom Chat"
