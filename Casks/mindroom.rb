@@ -1,6 +1,6 @@
 cask "mindroom" do
-  version "2026.11.745"
-  sha256 "c45998ed4f763f3d00fd153c439c9e1ee19496acb08077211c8dc5678a7e2fc2"
+  version "2026.11.746"
+  sha256 "6593004893b1dcee40518009c6df57ca5aab26933bb67c24bd50c191f9f73bfb"
 
   url "https://github.com/mindroom-ai/mindroom/releases/download/v#{version}/MindRoom.dmg"
   name "MindRoom"
