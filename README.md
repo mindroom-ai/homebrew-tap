@@ -9,13 +9,13 @@ Homebrew tap for [MindRoom](https://github.com/mindroom-ai/mindroom) and [MindRo
 
 ## Install
 
-The MindRoom macOS app, for local agents and computer access:
+The MindRoom macOS app for local agents and computer access requires Apple silicon and macOS 14 (Sonoma) or later.
 
 ```bash
 brew install --cask mindroom-ai/tap/mindroom
 ```
 
-MindRoom Chat, the chat app for MindRoom agents:
+MindRoom Chat, the chat app for MindRoom agents, requires macOS 13 (Ventura) or later.
 
 ```bash
 brew install --cask mindroom-ai/tap/mindroom-chat
